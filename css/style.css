@@ -1,0 +1,125 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header */
+header {
+    background-color: #263b50;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Main area */
+main {
+    width: 80%;
+    margin: 20px auto;
+}
+
+/* Form section */
+.task-form {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+form {
+    display: flex;
+    gap: 10px;
+}
+
+input, select {
+    padding: 10px;
+    border: 1px solid gray;
+    border-radius: 5px;
+}
+
+/* Buttons */
+button {
+    background-color: #263b50;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Task list */
+.task-list {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.filters {
+    margin-bottom: 20px;
+}
+
+ul {
+    padding: 0;
+}
+
+li {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 15px;
+    border-bottom: 1px solid #ddd;
+}
+
+/* Priority colors */
+.low {
+    background-color: lightgreen;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+.medium {
+    background-color: orange;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+.high {
+    background-color: lightcoral;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+/* Completed task */
+.completed span:first-of-type {
+    text-decoration: line-through;
+    color: gray;
+}
+
+/* Footer */
+footer {
+    background-color: #263b50;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+/* Mobile responsive design */
+@media screen and (max-width: 600px) {
+
+    main {
+        width: 90%;
+    }
+
+    form {
+        flex-direction: column;
+    }
+
+    li {
+        flex-wrap: wrap;
+    }
+
+}
